@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard - Party Hall Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="user-bg">
+  <div class="dashboard">
+    <h2>Welcome to Party Hall Booking</h2>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+
+    <div class="search-box">
+      <input type="text" id="filterCity" placeholder="Enter city">
+      <input type="text" id="filterLocation" placeholder="Enter location">
+      <button onclick="displayHalls(document.getElementById('filterCity').value, document.getElementById('filterLocation').value)">Search</button>
+    </div>
+
+    <h3>Available Halls</h3>
+    <div id="hallList" class="hall-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>displayHalls();</script>
+</body>
+</html>

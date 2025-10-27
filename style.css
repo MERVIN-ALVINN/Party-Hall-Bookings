@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-bg {
+  background-image: url('image_2024-09-30-12-39-56_66fa9c1c557a9.jpg');
+}
+
+.register-bg {
+  background-image: url('diamond_banquet_hall_with_seating_arrangement_for_conference_and_weddings4_wq7t1z.avif');
+}
+
+.user-bg {
+  background-image: url('diamond_banquet_hall_with_seating_arrangement_for_conference_and_weddings4_wq7t1z.avif');
+}
+
+.admin-bg {
+  background-image: url('diamond_banquet_hall_with_seating_arrangement_for_conference_and_weddings4_wq7t1z.avif');
+}
+
+.login-container, .dashboard {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  width: 320px;
+  text-align: center;
+}
+
+.dashboard {
+  width: 80%;
+  max-width: 900px;
+  text-align: left;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+label {
+  font-size: 14px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.logout-btn {
+  float: right;
+  width: auto;
+  background: #dc3545;
+}
+
+.logout-btn:hover {
+  background: #a71d2a;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.hall-list, .booking-list {
+  margin-top: 20px;
+}
+
+.hall-item, .booking-item {
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}

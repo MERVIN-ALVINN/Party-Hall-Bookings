@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Party Hall Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+
+  <div class="login-container">
+    <h2>Party Hall Booking</h2>
+
+    <div class="form-group">
+      <label>Login as:</label>
+      <select id="loginType" onchange="toggleLoginType()">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Username</label>
+      <input type="text" id="username" placeholder="Enter username">
+    </div>
+
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter password">
+    </div>
+
+    <button onclick="login()">Login</button>
+    <p id="registerLink">Don't have an account? <a href="register.html">Create one</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

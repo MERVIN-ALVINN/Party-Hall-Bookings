@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Party Hall Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-bg">
+  <div class="dashboard">
+    <h2>Admin Dashboard</h2>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+
+    <h3>Add New Hall</h3>
+    <form id="hallForm" onsubmit="event.preventDefault(); addHall();">
+      <input type="text" id="hallName" placeholder="Hall Name">
+      <input type="text" id="hallCity" placeholder="City">
+      <input type="text" id="hallLocation" placeholder="Location">
+      <button type="submit">Add Hall</button>
+    </form>
+
+    <h3>All Halls</h3>
+    <div id="hallList" class="hall-list"></div>
+
+    <h3>Bookings</h3>
+    <div id="bookingList" class="booking-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    displayHalls();
+    showBookings();
+  </script>
+</body>
+</html>
